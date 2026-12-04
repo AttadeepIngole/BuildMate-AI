@@ -14,6 +14,12 @@ AI-powered construction and real estate business automation MVP.
 - Python 3.10+
 - Internet connection for package installation and Gemini API use
 
+## Buildmate architecture
+
+
+<img width="1890" height="1185" alt="image" src="https://github.com/user-attachments/assets/9ed7e7fa-4743-4af1-a341-e2a1fff5c45a" />
+
+
 ## Run locally (Windows PowerShell)
 ```powershell
 cd BuildMate_AI_MVP
