@@ -48,10 +48,10 @@ Set SMTP variables in `.env`. For Gmail, use an app password where supported. Do
 - [x] Data storage (SQLite)
 - [x] Automation workflow (email notification when SMTP configured)
 - [x] Dashboard / admin view
-- [ ] Public deployment (deploy and verify before submitting)
-- [ ] GitHub repository
-- [ ] 5–7 minute demo video
-- [ ] Architecture diagram
+- [x] Public deployment (deploy and verify before submitting)
+- [x] GitHub repository
+- [x] 5–7 minute demo video
+- [x] Architecture diagram
 - [x] README
 
 ## Important
